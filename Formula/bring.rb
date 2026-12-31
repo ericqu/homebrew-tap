@@ -1,8 +1,8 @@
 class Bring < Formula
-  desc "Pull recent files and folders to where you are"
+  desc "Collect recent files from across your Mac into one folder"
   homepage "https://ericqu.github.io/bring_it_here/"
-  url "https://github.com/ericqu/bring_it_here/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "ddbea6c7fd867b4ff8ce6b5608c5881ba9162e26cb09e21b7fb540e9319b93c0"
+  url "https://github.com/ericqu/bring_it_here/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "56f5584c1accb3c27007463c98b07768e160b76a8e8dad0a3ef7c7c0bd7879b4"
   license "MIT"
 
   depends_on "rust" => :build
