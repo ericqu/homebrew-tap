@@ -14,5 +14,6 @@ class Bring < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/bring --version")
+    assert_match "MIT License", shell_output("#{bin}/bring --licenses")
   end
 end
