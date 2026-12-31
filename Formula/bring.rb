@@ -8,10 +8,6 @@ class Bring < Formula
   depends_on "rust" => :build
   depends_on :macos
 
-  def fetch
-    system "cargo", "fetch", *std_cargo_fetch_args
-  end
-
   def install
     system "cargo", "install", *std_cargo_args
   end
